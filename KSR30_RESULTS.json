@@ -1,0 +1,285 @@
+{
+ "schema": "cain42.ksr30.report.v1",
+ "study": "KSR-30-FEEDBACK-REVISION-VS-BEST-OF-N",
+ "entity": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "freeze_sha256": "1088237ff2225c0003a9459e24711393367617d508bf4e06ed9da67cb5327bae",
+ "salts_revealed": [
+  "ksr30-sealed-11abc021deca082c24806ad16f83a0ab",
+  "ksr30-sealed-d7e9b8e71ac3395880d264b2f5a61531"
+ ],
+ "rev_final": "REV_G4",
+ "bon_final": "BON_S1",
+ "pilot": {
+  "null": 0.341146,
+  "SG": 0.503906,
+  "REV_G1": 0.397135,
+  "REV_G2": 0.53776,
+  "REV_G3": 0.549479,
+  "REV_G4": 0.549479,
+  "BON_S1": 0.404948,
+  "BON_S2": 0.391927,
+  "BON_S3": 0.341146,
+  "BON_S4": 0.390625
+ },
+ "arms": {
+  "FROZEN": {
+   "primary": 0.193115,
+   "depth2": 0.295898,
+   "depth3": 0.090332,
+   "transfer": 0.178711,
+   "charged_evals": 1120.0,
+   "bridges": 0.0,
+   "n": 256
+  },
+  "SG": {
+   "primary": 0.398376,
+   "depth2": 0.438477,
+   "depth3": 0.358276,
+   "transfer": 0.314331,
+   "charged_evals": 1120.0,
+   "bridges": 20.710938,
+   "n": 256
+  },
+  "REV_G1": {
+   "primary": 0.317322,
+   "depth2": 0.363403,
+   "depth3": 0.27124,
+   "transfer": 0.29126,
+   "charged_evals": 1120.0,
+   "bridges": 20.679688,
+   "n": 256
+  },
+  "REV_G2": {
+   "primary": 0.489624,
+   "depth2": 0.479492,
+   "depth3": 0.499756,
+   "transfer": 0.4021,
+   "charged_evals": 1120.0,
+   "bridges": 20.742188,
+   "n": 256
+  },
+  "REV_G3": {
+   "primary": 0.502991,
+   "depth2": 0.487061,
+   "depth3": 0.518921,
+   "transfer": 0.418091,
+   "charged_evals": 1120.0,
+   "bridges": 20.722656,
+   "n": 256
+  },
+  "REV_G4": {
+   "primary": 0.506775,
+   "depth2": 0.488892,
+   "depth3": 0.524658,
+   "transfer": 0.423218,
+   "charged_evals": 1120.0,
+   "bridges": 20.75,
+   "n": 256
+  },
+  "BON_S1": {
+   "primary": 0.332153,
+   "depth2": 0.374634,
+   "depth3": 0.289673,
+   "transfer": 0.301025,
+   "charged_evals": 1120.0,
+   "bridges": 20.757812,
+   "n": 256
+  },
+  "BON_S2": {
+   "primary": 0.312622,
+   "depth2": 0.366089,
+   "depth3": 0.259155,
+   "transfer": 0.283081,
+   "charged_evals": 1120.0,
+   "bridges": 20.636719,
+   "n": 256
+  },
+  "BON_S3": {
+   "primary": 0.184021,
+   "depth2": 0.280762,
+   "depth3": 0.08728,
+   "transfer": 0.177612,
+   "charged_evals": 1120.0,
+   "bridges": 0.0,
+   "n": 256
+  },
+  "BON_S4": {
+   "primary": 0.31189,
+   "depth2": 0.363892,
+   "depth3": 0.259888,
+   "transfer": 0.284058,
+   "charged_evals": 1120.0,
+   "bridges": 20.644531,
+   "n": 256
+  },
+  "REV_FINAL": {
+   "primary": 0.506775,
+   "depth2": 0.488892,
+   "depth3": 0.524658,
+   "transfer": 0.423218,
+   "charged_evals": 1120.0,
+   "bridges": 20.75,
+   "n": 256
+  },
+  "BON_FINAL": {
+   "primary": 0.332153,
+   "depth2": 0.374634,
+   "depth3": 0.289673,
+   "transfer": 0.301025,
+   "charged_evals": 1120.0,
+   "bridges": 20.757812,
+   "n": 256
+  }
+ },
+ "hypotheses": [
+  {
+   "id": "H01",
+   "name": "REV_IMPROVES_OPERATOR_MINER_DEPTH3",
+   "contrast": "REV_FINAL - SG",
+   "endpoint": "sealed_depth3",
+   "sesoi": 0.03,
+   "stats": {
+    "n": 256,
+    "mean": 0.166382,
+    "sd": 0.166215,
+    "p_one_sided": 0.0,
+    "ci95": [
+     0.145924,
+     0.18684
+    ],
+    "mde80": 0.029104,
+    "ci95_two_sided": [
+     0.14602,
+     0.186743
+    ],
+    "p_holm": 0.0
+   },
+   "status": "CONFIRMED_DECISION_GRADE"
+  },
+  {
+   "id": "H02",
+   "name": "FEEDBACK_BEATS_BEST_OF_N_DEPTH3",
+   "contrast": "REV_FINAL - BON_FINAL",
+   "endpoint": "sealed_depth3",
+   "sesoi": 0.02,
+   "stats": {
+    "n": 256,
+    "mean": 0.234985,
+    "sd": 0.186557,
+    "p_one_sided": 0.0,
+    "ci95": [
+     0.212024,
+     0.257947
+    ],
+    "mde80": 0.032666,
+    "ci95_two_sided": [
+     0.212132,
+     0.257839
+    ],
+    "p_holm": 0.0
+   },
+   "status": "CONFIRMED_UNDERPOWERED"
+  },
+  {
+   "id": "H03",
+   "name": "RECURSION_G4_BEATS_G1_DEPTH3",
+   "contrast": "REV_G4 - REV_G1",
+   "endpoint": "sealed_depth3",
+   "sesoi": 0.02,
+   "stats": {
+    "n": 256,
+    "mean": 0.253418,
+    "sd": 0.181152,
+    "p_one_sided": 0.0,
+    "ci95": [
+     0.231121,
+     0.275715
+    ],
+    "mde80": 0.03172,
+    "ci95_two_sided": [
+     0.231227,
+     0.275609
+    ],
+    "p_holm": 0.0
+   },
+   "status": "CONFIRMED_UNDERPOWERED"
+  },
+  {
+   "id": "H04",
+   "name": "BON_IMPROVES_OPERATOR_MINER_DEPTH3",
+   "contrast": "BON_FINAL - SG",
+   "endpoint": "sealed_depth3",
+   "sesoi": 0.03,
+   "stats": {
+    "n": 256,
+    "mean": -0.068604,
+    "sd": 0.191863,
+    "p_one_sided": 0.9999999852032804,
+    "ci95": [
+     -0.092218,
+     -0.044989
+    ],
+    "mde80": 0.033595,
+    "ci95_two_sided": [
+     -0.092107,
+     -0.0451
+    ],
+    "p_holm": 0.9999999852032804
+   },
+   "status": "NEGATIVE"
+  },
+  {
+   "id": "H05",
+   "name": "REV_BEATS_FROZEN_DEPTH3",
+   "contrast": "REV_FINAL - FROZEN",
+   "endpoint": "sealed_depth3",
+   "sesoi": 0.05,
+   "stats": {
+    "n": 256,
+    "mean": 0.434326,
+    "sd": 0.180924,
+    "p_one_sided": 0.0,
+    "ci95": [
+     0.412058,
+     0.456595
+    ],
+    "mde80": 0.03168,
+    "ci95_two_sided": [
+     0.412163,
+     0.456489
+    ],
+    "p_holm": 0.0
+   },
+   "status": "CONFIRMED_DECISION_GRADE"
+  },
+  {
+   "id": "H06",
+   "name": "REV_TRANSFER_NON_INFERIOR_TO_SG",
+   "contrast": "REV_FINAL - SG",
+   "endpoint": "sealed_transfer",
+   "sesoi": 0.03,
+   "direction": "non_inferior",
+   "stats": {
+    "n": 256,
+    "mean": 0.108887,
+    "sd": 0.122617,
+    "p_one_sided": 0.0,
+    "ci95": [
+     0.093795,
+     0.123979
+    ],
+    "mde80": 0.02147,
+    "ci95_two_sided": [
+     0.093866,
+     0.123907
+    ]
+   },
+   "status": "CONFIRMED_NONINFERIOR"
+  }
+ ],
+ "gate_charged_parity": true,
+ "gate_sandboxed": true,
+ "api_spent_usd": 0.33936,
+ "n_rows": 3072
+}

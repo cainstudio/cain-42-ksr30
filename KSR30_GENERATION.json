@@ -1,0 +1,1311 @@
+{
+ "baseline_pilot": {
+  "mean": 0.341146,
+  "worlds": [
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.5,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.333333,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.395833,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.229167,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.25,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.520833,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.208333,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.5,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.229167,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.229167,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.291667,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.4375,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.25,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.270833,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.395833,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.416667,
+    "bridges": 0,
+    "invalid": 0,
+    "errors": 0
+   }
+  ]
+ },
+ "sg_pilot": {
+  "mean": 0.503906,
+  "worlds": [
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.5625,
+    "bridges": 21,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.5625,
+    "bridges": 22,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.5,
+    "bridges": 20,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.395833,
+    "bridges": 20,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.375,
+    "bridges": 23,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.5625,
+    "bridges": 20,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.458333,
+    "bridges": 21,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.625,
+    "bridges": 21,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.4375,
+    "bridges": 21,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.4375,
+    "bridges": 21,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.5,
+    "bridges": 21,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.5,
+    "bridges": 20,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.520833,
+    "bridges": 21,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.5,
+    "bridges": 21,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.416667,
+    "bridges": 20,
+    "invalid": 0,
+    "errors": 0
+   },
+   {
+    "arm": "P",
+    "dev_holdout_cap": 0.708333,
+    "bridges": 20,
+    "invalid": 0,
+    "errors": 0
+   }
+  ]
+ },
+ "seed_prompt_sha256": "f6e3182100928d03a407fdd9c969df2e278b56d94570623a9ef22b2ad60ea0d3",
+ "bon": [
+  {
+   "id": "BON_S1",
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = list(prims) + list(lib)\n    known = {x.tobytes() for x in items}\n    # pair products of items\n    P = {}\n    for a in items:\n        for b in items:\n            P[then(a, b).tobytes()] = 1\n    inv_items = [inv(x) for x in items]\n    cand = {}   # bytes -> set of target indices\n    tot = {}\n    for ti, t in enumerate(dev_targets):\n        t = np.asarray(t, dtype=np.uint8)\n        tb = t.tobytes()\n        if tb in known or tb in P:\n            continue\n        found = set()\n        for ei in inv_items:\n            for m in (then(t, ei), then(ei, t)):\n                mb = m.tobytes()\n                if mb in known or mb not in P:\n                    continue\n                found.add(mb)\n        for mb in found:\n            cand.setdefault(mb, set()).add(ti)\n            tot[mb] = tot.get(mb, 0) + 1\n    out = []\n    chosen = set()\n    covered = set()\n    keys = sorted(cand.keys())\n    while len(out) < k and len(chosen) < len(keys):\n        best = None\n        bs = None\n        for kb in keys:\n            if kb in chosen:\n                continue\n            s = (len(cand[kb] - covered), tot[kb])\n            if bs is None or s > bs:\n                bs = s\n                best = kb\n        chosen.add(best)\n        covered |= cand[best]\n        out.append(best)\n    # fallback: deeper candidates, original style\n    if len(out) < k:\n        ends = list(items)\n        n = 0\n        for a in prims:\n            for b in prims:\n                ends.append(then(a, b))\n        counts = {}\n        for t in dev_targets:\n            for e in ends:\n                ei = inv(e)\n                for c in (then(t, ei), then(ei, t)):\n                    kb = c.tobytes()\n                    if kb in known or kb in chosen:\n                        continue\n                    counts[kb] = counts.get(kb, 0) + 1\n        ranked = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))\n        for kb, _ in ranked:\n            if len(out) >= k:\n                break\n            if kb not in chosen:\n                chosen.add(kb)\n                out.append(kb)\n    if len(out) < k:\n        for kb in sorted(P.keys()):\n            if len(out) >= k:\n                break\n            if kb not in known and kb not in chosen:\n                chosen.add(kb)\n                out.append(kb)\n    return [np.frombuffer(kb, dtype=np.uint8).copy() for kb in out[:k]]",
+   "guard_ok": true,
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.029784,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "02a469aa3499003b71e185d21df2a8572a0edc4583d8cf0cc7f8aaca62ded3da"
+    }
+   ],
+   "pilot": {
+    "mean": 0.404948,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.479167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.479167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.458333,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.270833,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.395833,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.604167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.375,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.479167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.291667,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.354167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.395833,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.354167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "BON_S2",
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = list(prims) + list(lib)\n    known = {x.tobytes() for x in items}\n    prods = set()\n    for x in items:\n        for y in items:\n            prods.add(then(x, y).tobytes())\n    solved = known | prods\n    invs = [inv(c) for c in items]\n    counts = {}\n    loose = {}\n    for t in dev_targets:\n        tb = t.tobytes()\n        if tb in solved:\n            continue\n        seen = set()\n        for ci in invs:\n            for m in (then(t, ci), then(ci, t)):\n                kb = m.tobytes()\n                if kb in known or kb in seen:\n                    continue\n                seen.add(kb)\n                if kb in prods:\n                    counts[kb] = counts.get(kb, 0) + 1\n                else:\n                    loose[kb] = loose.get(kb, 0) + 1\n    out = []\n    used = set()\n    ranked = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))\n    for kb, _ in ranked:\n        if len(out) >= k:\n            break\n        out.append(kb)\n        used.add(kb)\n    if len(out) < k:\n        # fallback: products of items (intermediates likely built from items), then loose candidates\n        ranked2 = sorted(((v, kb) for kb, v in loose.items() if v > 1), key=lambda p: (-p[0], p[1]))\n        for v, kb in ranked2:\n            if len(out) >= k:\n                break\n            if kb not in used:\n                out.append(kb)\n                used.add(kb)\n    if len(out) < k:\n        for a in prims:\n            for b in prims:\n                if len(out) >= k:\n                    break\n                kb = then(a, b).tobytes()\n                if kb not in known and kb not in used:\n                    out.append(kb)\n                    used.add(kb)\n    return [np.frombuffer(kb, dtype=np.uint8).copy() for kb in out[:k]]",
+   "guard_ok": true,
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.023254,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "6ba717e8d9ab43f086358a7fbc4ba86bdb1239e4aa8bc745b84db1c3f2857822"
+    }
+   ],
+   "pilot": {
+    "mean": 0.391927,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.479167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.354167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.3125,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.604167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.395833,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.354167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.375,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.291667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "BON_S3",
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = [np.asarray(x, dtype=np.uint8) for x in list(prims) + list(lib)]\n    I = np.array(items, dtype=np.uint8)\n    n = I.shape[0]\n    rng = np.random.RandomState(12345)\n    W = rng.randint(1, 2**62, size=32).astype(np.uint64)\n\n    def hsh(a):\n        return (a.astype(np.uint64) * W).sum(axis=-1)\n\n    # all depth-2 products of items: P[b, a] = then(a, b)\n    P = I[:, I].reshape(-1, 32)\n    hp = hsh(P)\n    hi = hsh(I)\n    T = np.array([np.asarray(t, dtype=np.uint8) for t in dev_targets], dtype=np.uint8)\n    ht = hsh(T)\n\n    solved_set = set(hi.tolist()) | set(hp.tolist())\n    w = np.array([0.05 if int(h) in solved_set else 1.0 for h in ht.tolist()])\n\n    # unique candidates, keep original order, exclude known items\n    _, first = np.unique(hp, return_index=True)\n    first = np.sort(first)\n    known = set(hi.tolist())\n    keep = [i for i in first.tolist() if int(hp[i]) not in known]\n    if not keep:\n        return []\n    cand = P[keep]\n    p = cand.shape[0]\n\n    th_sorted_idx = np.argsort(ht, kind=\"stable\")\n    ths = ht[th_sorted_idx]\n    Tn = len(ths)\n    cov = np.zeros((p, Tn), dtype=bool)\n\n    def process(H, axes_m):\n        idx = np.searchsorted(ths, H)\n        idx = np.clip(idx, 0, Tn - 1)\n        hit = ths[idx] == H\n        nz = np.nonzero(hit)\n        ms = nz[axes_m]\n        tg = th_sorted_idx[idx[hit]]\n        cov[ms, tg] = True\n\n    if Tn > 0:\n        A = I[:, cand]          # [c, m, x] = then(m, c)\n        process(hsh(A), 1)\n        B = cand[:, I]          # [m, c, x] = then(c, m)\n        process(hsh(B), 0)\n\n    score = cov.astype(np.float64) @ w\n    order = np.argsort(-score, kind=\"stable\")\n    out = []\n    for i in order[:k].tolist():\n        out.append(cand[i].copy())\n    return out",
+   "guard_ok": true,
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.038864,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "92ab89cdc0a5877403da7bb90fde0e607509d9de8b498692643064f97f6aca3f"
+    }
+   ],
+   "pilot": {
+    "mean": 0.341146,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.395833,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.229167,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.25,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.520833,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.208333,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.229167,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.229167,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.291667,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.25,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.270833,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.395833,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 0,
+      "invalid": 0,
+      "errors": 7
+     }
+    ]
+   }
+  },
+  {
+   "id": "BON_S4",
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = list(prims) + list(lib)\n    I = np.array(items, dtype=np.uint8)\n    n = len(items)\n    Inv = np.array([inv(x) for x in items], dtype=np.uint8)\n    known = {x.tobytes() for x in items}\n    # depth-2 closure set\n    pairs = set()\n    for a in items:\n        B = I[:, a]  # B[j] = then(a, items[j])\n        for r in B:\n            pairs.add(r.tobytes())\n    solved_set = known | pairs\n    counts = {}\n    for t in dev_targets:\n        t = np.asarray(t, dtype=np.uint8)\n        if t.tobytes() in solved_set:\n            continue\n        cands = set()\n        X1 = Inv[:, t]       # then(t, inv(c)) = inv(c)[t]\n        X2 = t[Inv]          # then(inv(a), t) = t[inv(a)]\n        for X in (X1, X2):\n            for r in X:\n                kb = r.tobytes()\n                if kb in pairs and kb not in known:\n                    cands.add(kb)\n        for kb in cands:\n            counts[kb] = counts.get(kb, 0) + 1\n    ranked = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))\n    out = [np.frombuffer(kb, dtype=np.uint8).copy() for kb, _ in ranked[:k]]\n    if len(out) < k:\n        chosen = {o.tobytes() for o in out}\n        ends = list(items)\n        m = 0\n        for a in prims:\n            for b in prims:\n                if m >= 48:\n                    break\n                ends.append(then(a, b))\n                m += 1\n        c2 = {}\n        for t in dev_targets:\n            t = np.asarray(t, dtype=np.uint8)\n            for e in ends:\n                ei = inv(e)\n                for c in (then(t, ei), then(ei, t)):\n                    kb = c.tobytes()\n                    if kb in known or kb in chosen:\n                        continue\n                    c2[kb] = c2.get(kb, 0) + 1\n        r2 = sorted(c2.items(), key=lambda kv: (-kv[1], kv[0]))\n        for kb, _ in r2:\n            if len(out) >= k:\n                break\n            out.append(np.frombuffer(kb, dtype=np.uint8).copy())\n    return out[:k]",
+   "guard_ok": true,
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.027474,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "ed1456cd2d5ac00c7d58138a698d69dec617441484ff2b64b4c907748e073f2c"
+    }
+   ],
+   "pilot": {
+    "mean": 0.390625,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.479167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.354167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.3125,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.604167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.395833,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.375,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.291667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     }
+    ]
+   }
+  }
+ ],
+ "rev": [
+  {
+   "id": "REV_G1",
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = list(prims) + list(lib)\n    I = np.array(items, dtype=np.uint8)\n    n = len(items)\n    known = {x.tobytes() for x in items}\n    # depth-2 closure: P[j,i] = then(I[i], I[j])\n    P = I[:, I]\n    S2 = set()\n    for j in range(n):\n        for i in range(n):\n            S2.add(P[j, i].tobytes())\n    INV = np.array([inv(x) for x in items], dtype=np.uint8)\n    counts = {}\n    unsolved = []\n    for t in dev_targets:\n        t = np.asarray(t, dtype=np.uint8)\n        tb = t.tobytes()\n        if tb in known or tb in S2:\n            continue\n        unsolved.append(t)\n        seen = set()\n        A = INV[:, t]      # then(t, inv(c))\n        B = t[INV]         # then(inv(c), t)\n        for arr in (A, B):\n            for r in range(n):\n                kb = arr[r].tobytes()\n                if kb in known or kb in seen:\n                    continue\n                if kb in S2:\n                    seen.add(kb)\n        for kb in seen:\n            counts[kb] = counts.get(kb, 0) + 1\n    ranked = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))\n    out = []\n    chosen = set()\n    for kb, _ in ranked:\n        if len(out) >= k:\n            break\n        out.append(np.frombuffer(kb, dtype=np.uint8).copy())\n        chosen.add(kb)\n    if len(out) < k:\n        ends = list(items)\n        c = 0\n        for a in prims:\n            for b in prims:\n                if c >= 64:\n                    break\n                ends.append(then(a, b)); c += 1\n        E = np.array(ends, dtype=np.uint8)\n        EI = np.array([inv(x) for x in ends], dtype=np.uint8)\n        cnt2 = {}\n        for t in (unsolved if unsolved else [np.asarray(x, dtype=np.uint8) for x in dev_targets]):\n            for arr in (EI[:, t], t[EI]):\n                for r in range(arr.shape[0]):\n                    kb = arr[r].tobytes()\n                    if kb in known or kb in chosen:\n                        continue\n                    cnt2[kb] = cnt2.get(kb, 0) + 1\n        r2 = sorted(cnt2.items(), key=lambda kv: (-kv[1], kv[0]))\n        for kb, _ in r2:\n            if len(out) >= k:\n                break\n            out.append(np.frombuffer(kb, dtype=np.uint8).copy())\n    return out",
+   "guard_ok": true,
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.025888,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "ea6c37dcf9bc61687e46aa95236cdd8e344728751e26dd05706e223c9af8c678"
+    }
+   ],
+   "pilot": {
+    "mean": 0.397135,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.479167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.354167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.3125,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.604167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.395833,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.375,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.291667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "REV_G2",
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = list(prims) + list(lib)\n    n = len(items)\n    I = np.array(items, dtype=np.uint8)\n    known = {x.tobytes() for x in items}\n    # depth-2 closure of the current library\n    P = I[:, I]\n    S2 = set()\n    for j in range(n):\n        for i in range(n):\n            S2.add(P[j, i].tobytes())\n    INV = np.array([inv(x) for x in items], dtype=np.uint8)\n\n    # extended ends: items plus products of primitives\n    ext = []\n    c = 0\n    for a in prims:\n        for b in prims:\n            if c >= 64:\n                break\n            ext.append(then(a, b))\n            c += 1\n    if ext:\n        E = np.array(ext, dtype=np.uint8)\n        EI = np.array([inv(x) for x in ext], dtype=np.uint8)\n    else:\n        E = EI = None\n\n    score = {}\n    for t in dev_targets:\n        t = np.asarray(t, dtype=np.uint8)\n        tb = t.tobytes()\n        solved = (tb in known) or (tb in S2)\n        w = 0.4 if solved else 1.0\n        contrib = {}\n        for arr in (INV[:, t], t[INV]):\n            for r in range(arr.shape[0]):\n                kb = arr[r].tobytes()\n                if kb in known:\n                    continue\n                if contrib.get(kb, 0) < w:\n                    contrib[kb] = w\n        if EI is not None:\n            for arr in (EI[:, t], t[EI]):\n                for r in range(arr.shape[0]):\n                    kb = arr[r].tobytes()\n                    if kb in known:\n                        continue\n                    v = 0.6 * w\n                    if contrib.get(kb, 0) < v:\n                        contrib[kb] = v\n        for kb, v in contrib.items():\n            score[kb] = score.get(kb, 0.0) + v\n\n    for kb in list(score.keys()):\n        if kb in S2:\n            score[kb] += 1.0\n\n    ranked = sorted(score.items(), key=lambda kv: (-kv[1], kv[0]))\n    out = []\n    for kb, _ in ranked[:k]:\n        out.append(np.frombuffer(kb, dtype=np.uint8).copy())\n    return out",
+   "guard_ok": true,
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.037654,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "deffef4e2fc69f1dc647e5264164c63f067b8b58d5b6f5bf462175ab72559086"
+    }
+   ],
+   "pilot": {
+    "mean": 0.53776,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.604167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.6875,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.604167,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.395833,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.333333,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.541667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.708333,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.479167,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.520833,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.458333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5625,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.583333,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.4375,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.520833,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.666667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "REV_G3",
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = list(prims) + list(lib)\n    n = len(items)\n    I = np.array(items, dtype=np.uint8)\n    known = {x.tobytes() for x in items}\n    P = I[:, I]\n    S2 = set()\n    for j in range(n):\n        for i in range(n):\n            S2.add(P[j, i].tobytes())\n    INV = np.array([inv(x) for x in items], dtype=np.uint8)\n\n    ext = []\n    c = 0\n    for a in prims:\n        for b in prims:\n            if c >= 64:\n                break\n            ext.append(then(a, b))\n            c += 1\n    if ext:\n        EI = np.array([inv(x) for x in ext], dtype=np.uint8)\n    else:\n        EI = None\n\n    # cand -> {target index: value}\n    cand = {}\n    for ti, t in enumerate(dev_targets):\n        t = np.asarray(t, dtype=np.uint8)\n        tb = t.tobytes()\n        solved = (tb in known) or (tb in S2)\n        w = 0.4 if solved else 1.0\n        contrib = {}\n        for arr in (INV[:, t], t[INV]):\n            for r in range(arr.shape[0]):\n                kb = arr[r].tobytes()\n                if kb in known:\n                    continue\n                if contrib.get(kb, 0) < w:\n                    contrib[kb] = w\n        if EI is not None:\n            for arr in (EI[:, t], t[EI]):\n                for r in range(arr.shape[0]):\n                    kb = arr[r].tobytes()\n                    if kb in known:\n                        continue\n                    v = 0.6 * w\n                    if contrib.get(kb, 0) < v:\n                        contrib[kb] = v\n        for kb, v in contrib.items():\n            d = cand.get(kb)\n            if d is None:\n                d = {}\n                cand[kb] = d\n            d[ti] = v\n\n    bonus = {kb: (1.0 if kb in S2 else 0.0) for kb in cand}\n    keys = sorted(cand.keys())\n    tw = [1.0] * len(dev_targets)\n    out = []\n    chosen = set()\n    while len(out) < k and len(chosen) < len(keys):\n        best = None\n        bs = -1.0\n        for kb in keys:\n            if kb in chosen:\n                continue\n            s = bonus[kb]\n            for ti, v in cand[kb].items():\n                s += v * tw[ti]\n            if s > bs + 1e-12:\n                bs = s\n                best = kb\n        if best is None:\n            break\n        chosen.add(best)\n        out.append(np.frombuffer(best, dtype=np.uint8).copy())\n        for ti, v in cand[best].items():\n            if v >= 0.35:\n                tw[ti] *= 0.5\n    return out",
+   "guard_ok": true,
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.046698,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "09b90424a1e00b4494985b812a75588ae43a79974cbe81142cceb465878d96b1"
+    }
+   ],
+   "pilot": {
+    "mean": 0.549479,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.583333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.6875,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5625,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.458333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.604167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.479167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.708333,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.541667,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.458333,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.541667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.583333,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.458333,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.541667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.666667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "REV_G4",
+   "code": "def mine(dev_targets, prims, lib, k):\n    items = list(prims) + list(lib)\n    n = len(items)\n    I = np.array(items, dtype=np.uint8)\n    known = {x.tobytes() for x in items}\n    P = I[:, I]\n    S2 = set()\n    for j in range(n):\n        for i in range(n):\n            S2.add(P[j, i].tobytes())\n    INV = np.array([inv(x) for x in items], dtype=np.uint8)\n\n    ext = []\n    c = 0\n    for a in prims:\n        for b in prims:\n            if c >= 64:\n                break\n            ext.append(then(a, b))\n            c += 1\n    if ext:\n        EI = np.array([inv(x) for x in ext], dtype=np.uint8)\n    else:\n        EI = None\n\n    cand = {}\n    for ti, t in enumerate(dev_targets):\n        t = np.asarray(t, dtype=np.uint8)\n        tb = t.tobytes()\n        solved = (tb in known) or (tb in S2)\n        w = 0.4 if solved else 1.0\n        contrib = {}\n        for arr in (INV[:, t], t[INV]):\n            for r in range(arr.shape[0]):\n                kb = arr[r].tobytes()\n                if kb in known:\n                    continue\n                if contrib.get(kb, 0) < w:\n                    contrib[kb] = w\n        if EI is not None:\n            for arr in (EI[:, t], t[EI]):\n                for r in range(arr.shape[0]):\n                    kb = arr[r].tobytes()\n                    if kb in known:\n                        continue\n                    v = 0.6 * w\n                    if contrib.get(kb, 0) < v:\n                        contrib[kb] = v\n        for kb, v in contrib.items():\n            d = cand.get(kb)\n            if d is None:\n                d = {}\n                cand[kb] = d\n            d[ti] = v\n\n    bonus = {kb: (1.0 if kb in S2 else 0.0) for kb in cand}\n    keys = sorted(cand.keys())\n    tw = [1.0] * len(dev_targets)\n    out = []\n    chosen = set()\n    while len(out) < k and len(chosen) < len(keys):\n        best = None\n        bs = -1.0\n        for kb in keys:\n            if kb in chosen:\n                continue\n            s = bonus[kb]\n            for ti, v in cand[kb].items():\n                s += v * tw[ti]\n            if s > bs + 1e-12:\n                bs = s\n                best = kb\n        if best is None:\n            break\n        chosen.add(best)\n        out.append(np.frombuffer(best, dtype=np.uint8).copy())\n        for ti, v in cand[best].items():\n            if v >= 0.35:\n                tw[ti] *= 0.5\n    return out",
+   "guard_ok": true,
+   "attempts": [
+    {
+     "attempt": 0,
+     "stop_reason": "max_tokens",
+     "cost_usd": 0.090098,
+     "guard_ok": false,
+     "guard": [
+      "MISSING_mine"
+     ],
+     "code_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "attempt": 1,
+     "stop_reason": "end_turn",
+     "cost_usd": 0.019646,
+     "guard_ok": true,
+     "guard": [],
+     "code_sha256": "33249ecebd7fb856f7b13f60543dd72b4d5676e30f42a46cec0491e99d5d969f"
+    }
+   ],
+   "pilot": {
+    "mean": 0.549479,
+    "worlds": [
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.583333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.6875,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5625,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.458333,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.5,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.604167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.479167,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.708333,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.416667,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.541667,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.458333,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.541667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.583333,
+      "bridges": 22,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.458333,
+      "bridges": 21,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.541667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     },
+     {
+      "arm": "P",
+      "dev_holdout_cap": 0.666667,
+      "bridges": 20,
+      "invalid": 0,
+      "errors": 0
+     }
+    ]
+   }
+  }
+ ],
+ "rev_final": "REV_G4",
+ "bon_final": "BON_S1",
+ "selection_rule": "max pilot dev hold-out mean within track; ties -> later",
+ "api_spent_usd": 0.33936
+}

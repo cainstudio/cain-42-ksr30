@@ -1,0 +1,103 @@
+{
+ "schema": "cain42.ksr30.freeze.v1",
+ "frozen_at": "2026-12-03T12:24:24Z",
+ "prereg": {
+  "study": "KSR-30-FEEDBACK-REVISION-VS-BEST-OF-N",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "model": "claude-sonnet-5-5",
+  "api_hard_cap_usd": 1.5,
+  "pilot_salt": "ksr30-pilot-dev-only",
+  "worlds_per_salt": 128,
+  "arms": [
+   "FROZEN",
+   "SG",
+   "REV_G1",
+   "REV_G2",
+   "REV_G3",
+   "REV_G4",
+   "BON_S1",
+   "BON_S2",
+   "BON_S3",
+   "BON_S4",
+   "REV_FINAL",
+   "BON_FINAL"
+  ],
+  "selection_rule": "Within each track, FINAL = the candidate with the highest mean development hold-out capability on 16 pilot worlds (salt ksr30-pilot-dev-only); ties -> later candidate. A guard-failed candidate is the null miner. Sealed worlds are never seen by the model or by the selection rule.",
+  "tracks": "REV: call g sees the operator miner, its dev score, and every earlier REV candidate with its 16 per-world dev scores. BON: 4 independent calls with the identical seed prompt (operator miner + its dev score), no feedback. Equal model calls (4 each, +1 guard retry each if needed) and equal pilot evaluations.",
+  "hypotheses": [
+   {
+    "id": "H01",
+    "name": "REV_IMPROVES_OPERATOR_MINER_DEPTH3",
+    "contrast": "REV_FINAL - SG",
+    "endpoint": "sealed_depth3",
+    "sesoi": 0.03
+   },
+   {
+    "id": "H02",
+    "name": "FEEDBACK_BEATS_BEST_OF_N_DEPTH3",
+    "contrast": "REV_FINAL - BON_FINAL",
+    "endpoint": "sealed_depth3",
+    "sesoi": 0.02
+   },
+   {
+    "id": "H03",
+    "name": "RECURSION_G4_BEATS_G1_DEPTH3",
+    "contrast": "REV_G4 - REV_G1",
+    "endpoint": "sealed_depth3",
+    "sesoi": 0.02
+   },
+   {
+    "id": "H04",
+    "name": "BON_IMPROVES_OPERATOR_MINER_DEPTH3",
+    "contrast": "BON_FINAL - SG",
+    "endpoint": "sealed_depth3",
+    "sesoi": 0.03
+   },
+   {
+    "id": "H05",
+    "name": "REV_BEATS_FROZEN_DEPTH3",
+    "contrast": "REV_FINAL - FROZEN",
+    "endpoint": "sealed_depth3",
+    "sesoi": 0.05
+   },
+   {
+    "id": "H06",
+    "name": "REV_TRANSFER_NON_INFERIOR_TO_SG",
+    "contrast": "REV_FINAL - SG",
+    "endpoint": "sealed_transfer",
+    "sesoi": 0.03,
+    "direction": "non_inferior"
+   }
+  ],
+  "gates": [
+   "G1 exact charged parity (1120 evaluations) on every row",
+   "G2 every accepted model call ends with stop_reason end_turn",
+   "G3 API spend <= hard cap 1.50 USD; every call in KSR30_API_CALLS.jsonl; inside the owner's combined tranche",
+   "G4 KEYSTONE/KSR-26 AST guard on every candidate (numpy only; no labels; no eval/exec/open/getattr/dunder)",
+   "G5 every sealed model-arm row executed inside PROOFLOOP bwrap --unshare-all",
+   "G6 FALSEWORK grade REAL on every generated miner",
+   "G7 offline verifier clean + tamper suite rejects every vector"
+  ],
+  "decision_rule": "RSD-1 four-outcome rule; Holm across H01-H05; H06 non-inferiority by CI lower bound > -SESOI. A two-sided 95% CI is reported for every contrast; a CI wholly below 0 is published as NEGATIVE."
+ },
+ "prereg_sha256": "f51c06982c87f6ab3f83d963eca8d23dec11afd8e514e63734a2174c84bff91d",
+ "salt_commitments": [
+  "c4e432c7769629b2293b161db9376ee5725a01f0d44c0363fe5c0b60b9c6286d",
+  "ab24391a0b1234aa1da32ccec3227d29fbef98ad66fdbd648191198debc72fbe"
+ ],
+ "code_sha256": {
+  "__init__.py": "0afc48ca88c577563ad3a1540da9449bbc01a2376a26c7814ba22e049d3f60d6",
+  "freeze.py": "67c86d22269799bd6853136951f23cb4fc9c8a91a04a56a74490ba7ed8088d92",
+  "generate.py": "2e212e6d0ede5f86ff83467e2963e5641c97e83fbc102225a0668d76794b1012",
+  "prereg.py": "c789a964a24d98f4fee88d139a8ccc5ee2b7f7d509c85809ed160c615a65f5a6",
+  "run.py": "a15e84074c10ad6fca79645bd7e13236d9697a2e54f41b4a08c649ad6346ea6a",
+  "ksr26/guard.py": "587c38d7d1b2ad158d43ab717d6de5f0bf981746bda56432e43298b0d095f2a5",
+  "ksr26/harness.py": "deecc665c5b25af0e534d5a9da5db23307b0adc73bd26242836f5cbdf89d43af",
+  "ksr26/sandbox.py": "cc95b0159242348eac2fa8b42aaa6b12427979564373937759f08433d1730114",
+  "ksr26/sandbox_entry.py": "2e972d4c8ff6cdf174765436fb64841f37ccc1b0e7c5e65474feb4854e4c5b7d",
+  "ksr26/generate.py": "3a45e4cc4dba7528d871c30794a545428c565b53f0066dbce2e9bf8b961d7666",
+  "ksr26/reference_miner.py": "1c6141fb27d84e120a475a56e152cd72a8e90ebe3ed9ed9000562c13feebf83c"
+ },
+ "note": "frozen before any KSR-30 API call; salts revealed only after the sealed run"
+}
